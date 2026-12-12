@@ -26,6 +26,12 @@ public class BubbleSort {
         }
     }
 
+    /**
+     * Ordena el array de mayor a menor comparando pares de elementos
+     * adyacentes e intercambiándolos si el anterior es menor que el siguiente.
+     *
+     * @param a array de enteros que se ordena de forma descendente (se modifica)
+     */
     public static void bubbleSortDesc(int[] a) {
         int n = a.length - 1;
         for (int i = 0; i < n; i++) {
